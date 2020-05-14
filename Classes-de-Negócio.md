@@ -1,1 +1,1 @@
-Diagrama com as classes de Negócio de alto nível do projeto
+![](https://i.imgur.com/v0xTJh6.png)
