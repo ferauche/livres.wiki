@@ -1,0 +1,1 @@
+Os padrões GOF que utilizamos foi o Facade e o Strategy esses padrões foram utilizados nas nosssas services. O padrão de projeto não GOF utilizado foi o padrão do framework Spring Boot, onde a aplicação é dividida em quatro camadas: Controllers, Services, Implementações das Services e Repositories.
